@@ -2,6 +2,7 @@
 
 An AI-powered Resume Analyzer built with React, Flask, and Google Gemini API. It analyzes resumes, calculates an ATS score, extracts key skills, and provides AI-generated suggestions to improve the resume.
 
+
 ## ✨ Features
 
 - 📄 Upload resumes in **PDF** and **DOCX** format
@@ -31,3 +32,22 @@ An AI-powered Resume Analyzer built with React, Flask, and Google Gemini API. It
 - PyMuPDF
 - python-docx
 - Flask-CORS
+
+
+## 📷 Screenshots
+
+### Upload Page
+
+![Upload Page](images/upload-page.png)
+
+---
+
+### Processing Page
+
+![Processing Page](images/processing-page.png)
+
+---
+
+### Results Page
+
+![Results Page](images/results-page.png)
