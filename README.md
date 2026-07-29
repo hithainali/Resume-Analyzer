@@ -51,3 +51,28 @@ An AI-powered Resume Analyzer built with React, Flask, and Google Gemini API. It
 ### Results Page
 
 ![Results Page](images/results-page.png)
+
+
+## 🚀 Run Locally
+
+### 1. Clone the repository
+
+```bash
+git clone https://github.com/hithainali/Resume-Analyzer.git
+```
+
+### 2. Frontend
+
+```bash
+cd frontend
+npm install
+npm run dev
+```
+
+### 3. Backend
+
+```bash
+cd backend
+pip install -r requirements.txt
+python app.py
+```
