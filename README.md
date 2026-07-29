@@ -12,6 +12,7 @@ An AI-powered Resume Analyzer built with React, Flask, and Google Gemini API. It
 - ⚡ Modern and responsive React interface
 - 🔄 Real-time analysis workflow
 
+
 ## 🛠️ Tech Stack
 
 ### Frontend
